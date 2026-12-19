@@ -36,7 +36,7 @@ another, smaller or fingerprinted, byte stream.
 | [`bzip2`](https://github.com/go-compressions/bzip2)         | Pure-Go bzip2 **encoder** — the half `compress/bzip2` does not have. Every archive is read back by `compress/bzip2` AND the reference `bzip2 -t`. |
 | [`compress`](https://github.com/go-compressions/compress)   | Reader for the `.Z` format of `compress(1)` — the LZW `compress/lzw` cannot read, because `.Z` has its own header and a growing code width. |
 | [`lzip`](https://github.com/go-compressions/lzip)           | Reader for lzip (`.lz`) — LZMA with its own framing and CRC. Fixtures written by real GNU lzip 1.26 and plzip 1.13. |
-| [`lzo`](https://github.com/go-compressions/lzo)             | LZO1X decoder and lzop (`.lzo`) container reader, written from a prose description because liblzo2 is GPL-2.0 and this is BSD-3-Clause. |
+| [`lzo`](https://github.com/go-compressions/lzo)             | LZO1X compressor and decoder, and lzop (`.lzo`) container reader and writer (v0.5.0), written from a prose description because liblzo2 is GPL-2.0 and this is BSD-3-Clause. |
 | [`adc`](https://github.com/go-compressions/adc)             | Apple Data Compression decoder — the UDCO flavour of a UDIF disk image. Fixtures come off streams Apple wrote. |
 
 ### Content-addressable hashes
